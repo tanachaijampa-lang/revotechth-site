@@ -13,125 +13,139 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--bg2:#0f172a;--card:#141d33;--line:#243452;--text:#e8edf7;--muted:#9fb0cc;--accent:#f5a524;--accent-d:#c67f0e;--blue:#38bdf8;--green:#34d399;--maxw:1120px}
+:root{--bg:#070707;--bg2:#0d0d0d;--card:#151515;--card2:#1c1c1c;--line:#262626;--text:#f3f3f3;--muted:#a3a3a3;--o:#ff5c1a;--o2:#ff7a3d;--od:#c73f08;--ink:#120500;--maxw:1140px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-a{color:var(--blue)}
+a{color:var(--o2)}
 img,video{max-width:100%;display:block}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:rgba(11,16,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;position:relative}
+header{position:sticky;top:0;z-index:20;background:rgba(7,7,7,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.12em;font-size:1.2rem;color:#fff;text-decoration:none}
 .logo svg{width:30px;height:30px}
-.logo span{color:var(--accent)}
+.logo span{color:var(--o)}
 nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.95rem}
 nav a:hover{color:#fff}
-nav a.cta{background:var(--accent);color:#1a1200;padding:8px 16px;border-radius:8px;font-weight:700}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:12px;font-weight:700;text-decoration:none;margin:6px 6px 6px 0;transition:.15s}
-.btn.primary{background:var(--accent);color:#1a1200}
-.btn.primary:hover{background:#ffb83d;transform:translateY(-1px)}
-.btn.ghost{border:1px solid var(--line);color:var(--text)}
-.btn.ghost:hover{border-color:var(--muted)}
+nav a.cta{background:var(--o);color:#fff;padding:9px 18px;border-radius:999px;font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;margin:6px 6px 6px 0;transition:.15s}
+.btn.primary{background:var(--o);color:#fff;box-shadow:0 10px 30px rgba(255,92,26,.35)}
+.btn.primary:hover{background:var(--o2);transform:translateY(-1px)}
+.btn.ghost{border:1px solid #3a3a3a;color:var(--text);background:rgba(255,255,255,.03)}
+.btn.ghost:hover{border-color:#666}
 .btn svg{width:18px;height:18px}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--o2);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.kicker::before{content:"";width:22px;height:2px;background:var(--o)}
+em.o{font-style:normal;color:var(--o)}
+
+/* glows */
+.glow{position:absolute;pointer-events:none;filter:blur(90px);opacity:.55;border-radius:50%;background:radial-gradient(circle,var(--o) 0%,rgba(255,92,26,.35) 40%,transparent 70%)}
 
 /* hero */
-.hero{position:relative;padding:64px 0 48px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 20% 0%,rgba(245,165,36,.16),transparent 60%),radial-gradient(700px 400px at 90% 10%,rgba(56,189,248,.12),transparent 60%);pointer-events:none}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative}
-.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);font-weight:900;line-height:1.2;margin:0 0 18px}
-.hero h1 em{font-style:normal;color:var(--accent)}
+.hero{position:relative;padding:72px 0 64px;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .g1{width:520px;height:520px;right:-140px;top:-120px}
+.hero .g2{width:360px;height:360px;left:-160px;bottom:-200px;opacity:.35}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2rem,4.4vw,3.3rem);font-weight:900;line-height:1.18;margin:0 0 18px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--o)}
 .hero p.lead{color:var(--muted);font-size:1.12rem;margin:0 0 26px;max-width:560px}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.badge{border:1px solid var(--line);background:rgba(20,29,51,.7);border-radius:999px;padding:5px 13px;font-size:.85rem;color:var(--muted)}
-.badge b{color:var(--green);font-weight:700}
-.phone{position:relative;width:min(300px,80vw);margin:0 auto;border-radius:32px;background:#000;padding:10px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line)}
-.phone video{border-radius:24px;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
-.phone .cap{position:absolute;left:50%;transform:translateX(-50%);bottom:-14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:.8rem;color:var(--muted);white-space:nowrap}
+.badge{border:1px solid #2e2e2e;background:rgba(255,255,255,.03);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--muted)}
+.badge b{color:#fff;font-weight:700}
+.phone{position:relative;width:min(300px,80vw);margin:0 auto;border-radius:34px;background:#000;padding:10px;box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 0 1px #2a2a2a,0 0 80px rgba(255,92,26,.18)}
+.phone video{border-radius:26px;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.phone .cap{position:absolute;left:50%;transform:translateX(-50%);bottom:-14px;background:var(--o);color:#fff;border-radius:999px;padding:5px 16px;font-size:.8rem;font-weight:700;white-space:nowrap;box-shadow:0 8px 24px rgba(255,92,26,.4)}
 
-section{padding:64px 0;border-top:1px solid var(--line)}
+section{padding:72px 0;border-top:1px solid var(--line);position:relative;overflow:hidden}
 section.alt{background:var(--bg2)}
-h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;margin:0 0 8px}
-.sub{color:var(--muted);margin:0 0 30px;max-width:720px}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:900;margin:0 0 10px;line-height:1.2;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 32px;max-width:720px}
 .grid{display:grid;gap:20px}
 .grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .grid.three{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.card h3{margin:0 0 6px;font-size:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}
+.card h3{margin:0 0 6px;font-size:1.3rem;font-weight:800}
 .card p.lead{color:var(--muted);margin:0}
-.card .tag{display:inline-block;font-size:.78rem;color:var(--blue);border:1px solid var(--blue);border-radius:6px;padding:1px 9px;margin-bottom:12px;letter-spacing:.04em}
-.card ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
-.card li{margin:5px 0}
-.card.product img{border-radius:12px;margin-bottom:16px;border:1px solid var(--line)}
+.card .tag{display:inline-block;font-size:.76rem;color:#fff;background:var(--o);border-radius:999px;padding:3px 12px;margin-bottom:12px;letter-spacing:.06em;font-weight:700}
+.card ul{margin:14px 0 0;padding-left:0;list-style:none;color:var(--muted)}
+.card li{margin:7px 0;padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--o);box-shadow:0 0 10px rgba(255,92,26,.7)}
+.card.product img{border-radius:14px;margin-bottom:18px;border:1px solid #2a2a2a;background:#fff}
 
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.stat b{display:block;font-size:1.7rem;font-weight:900;color:#fff}
-.stat span{color:var(--muted);font-size:.9rem}
+.stat{background:linear-gradient(160deg,#181818,#101010);border:1px solid var(--line);border-radius:18px;padding:22px 22px;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;right:-40px;bottom:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(255,92,26,.45),transparent 70%);filter:blur(20px)}
+.stat b{display:block;font-size:2.2rem;font-weight:900;color:var(--o);line-height:1.1;margin-bottom:6px}
+.stat span{color:var(--muted);font-size:.92rem;position:relative}
 
 /* reels */
 .reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
-.reel{position:relative;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);cursor:pointer;aspect-ratio:9/16}
+.reel{position:relative;border-radius:20px;overflow:hidden;background:#000;border:1px solid #2a2a2a;cursor:pointer;aspect-ratio:9/16}
 .reel img{width:100%;height:100%;object-fit:cover;opacity:.9;transition:.2s}
 .reel:hover img{opacity:1;transform:scale(1.03)}
 .reel .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.reel .play span{width:56px;height:56px;border-radius:50%;background:rgba(245,165,36,.95);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.reel .play span{width:58px;height:58px;border-radius:50%;background:var(--o);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(255,92,26,.55)}
 .reel .play svg{width:22px;height:22px;margin-left:3px}
-.reel .lbl{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.9rem;font-weight:600}
-.reel .k{position:absolute;top:10px;left:10px;font-size:.72rem;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.15);border-radius:6px;padding:2px 8px;color:#fff}
+.reel .lbl{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(transparent,rgba(0,0,0,.9));font-size:.9rem;font-weight:600}
+.reel .k{position:absolute;top:10px;left:10px;font-size:.72rem;background:var(--o);border-radius:999px;padding:2px 10px;color:#fff;font-weight:700}
 .filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.filter button{background:var(--card);border:1px solid var(--line);color:var(--muted);padding:7px 16px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.9rem}
-.filter button.on{background:var(--accent);border-color:var(--accent);color:#1a1200;font-weight:700}
+.filter button{background:var(--card);border:1px solid var(--line);color:var(--muted);padding:8px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.9rem}
+.filter button.on{background:var(--o);border-color:var(--o);color:#fff;font-weight:700}
 
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.gal a{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;aspect-ratio:4/3}
+.gal a{position:relative;display:block;border-radius:16px;overflow:hidden;border:1px solid #2a2a2a;background:#fff;aspect-ratio:4/3}
 .gal img{width:100%;height:100%;object-fit:contain;padding:8px;transition:.2s}
 .gal a:hover img{transform:scale(1.04)}
-.gal span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:.9rem;font-weight:600}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-size:.9rem;font-weight:600}
 .lb img{max-height:90vh;max-width:96vw;border-radius:12px;background:#fff}
 
 /* lightbox */
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
 .lb.open{display:flex}
 .lb video{height:min(90vh,900px);max-width:96vw;aspect-ratio:9/16;border-radius:18px;background:#000}
 .lb .x{position:absolute;top:18px;right:22px;color:#fff;font-size:2rem;cursor:pointer;line-height:1;background:none;border:0}
 .lb .t{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--muted)}
 
 /* pricing */
-.price .amt{font-size:2.2rem;font-weight:900;color:#fff}
+.price .amt{font-size:2.4rem;font-weight:900;color:#fff;letter-spacing:-.02em}
 .price .was{color:var(--muted);text-decoration:line-through;margin-left:8px;font-size:1rem}
-.price .note{color:var(--accent);font-size:.9rem;font-weight:700;margin:4px 0 0}
-.price.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;position:relative}
-.price.best::after{content:"คุ้มที่สุด";position:absolute;top:-12px;right:18px;background:var(--accent);color:#1a1200;font-size:.78rem;font-weight:800;padding:3px 12px;border-radius:999px}
-.price .btn{margin-top:14px;width:100%;justify-content:center}
+.price .note{color:var(--o2);font-size:.9rem;font-weight:700;margin:4px 0 0}
+.price .btn{margin-top:16px;width:100%;justify-content:center}
+.price.best{background:linear-gradient(160deg,var(--o),var(--od));border-color:var(--o);color:#fff;box-shadow:0 20px 60px rgba(255,92,26,.35)}
+.price.best .amt,.price.best h3{color:#fff}
+.price.best .was{color:rgba(255,255,255,.7)}
+.price.best .note{color:#fff}
+.price.best ul{color:rgba(255,255,255,.9)}
+.price.best li::before{background:#fff;box-shadow:none}
+.price.best .btn.primary{background:#fff;color:var(--od);box-shadow:none}
+.price.best::after{content:"คุ้มที่สุด";position:absolute;top:-13px;right:18px;background:#fff;color:var(--od);font-size:.78rem;font-weight:900;padding:3px 14px;border-radius:999px}
 
 .steps{counter-reset:s}
-.steps .card{position:relative;padding-left:72px}
-.steps .card::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:24px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#1a1200;font-weight:900;display:flex;align-items:center;justify-content:center}
+.steps .card{position:relative;padding-left:74px}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:24px;width:36px;height:36px;border-radius:50%;background:var(--o);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(255,92,26,.45)}
 
 /* reviews */
 .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,420px));gap:16px}
-.rv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;border-left:4px solid var(--o)}
 .rv img{border-radius:10px;width:100%}
 .rv .q{margin:12px 0 0;color:var(--muted);font-size:.92rem}
 
 /* download */
 .dl{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
-.dl .card{border-color:var(--accent)}
-.dl code{background:#0b1020;border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-size:.9rem}
-.req{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin:0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
-.req li::before{content:"✓ ";color:var(--green);font-weight:700}
+.dl .card{border-color:var(--o);box-shadow:0 0 60px rgba(255,92,26,.12) inset}
+.dl code{background:#000;border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-size:.9rem}
 
 /* faq */
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
-summary::after{content:"+";color:var(--accent);font-size:1.4rem;font-weight:400}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--o);font-size:1.5rem;font-weight:400}
 details[open] summary::after{content:"–"}
 details p{color:var(--muted);margin:10px 0 0}
 
-.policy h3{margin:22px 0 6px;font-size:1.1rem}
+.policy h3{margin:22px 0 6px;font-size:1.1rem;color:#fff}
 .policy p,.policy li{color:var(--muted)}
 table{width:100%;border-collapse:collapse;margin-top:10px}
 td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
@@ -139,7 +153,7 @@ th{color:var(--muted);font-weight:500;width:34%}
 .contact a{font-weight:700}
 .fine{color:var(--muted);font-size:.9rem;margin-top:18px}
 footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-.line-btn{background:#06c755;color:#fff!important}
+.line-btn{background:#06c755;color:#fff!important;border-color:#06c755!important}
 
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr;text-align:center}
@@ -147,19 +161,18 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   .badges{justify-content:center}
   .phone{margin-top:28px}
   .dl{grid-template-columns:1fr}
-  .req{grid-template-columns:1fr}
   nav a:not(.cta){display:none}
-  section{padding:48px 0}
+  section{padding:52px 0}
 }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="#"><svg viewBox="0 0 32 32" fill="none"><path d="M3 18 16 6l13 12" stroke="#f5a524" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 17v9h16v-9" stroke="#e8edf7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>REVO<span>TECH</span></a>
+  <a class="logo" href="#"><svg viewBox="0 0 32 32" fill="none"><path d="M3 18 16 6l13 12" stroke="#ff5c1a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 17v9h16v-9" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>REVO<span>TECH</span></a>
   <nav><a href="#products">สินค้า</a><a href="#gallery">ผลงาน</a><a href="#videos">วิดีโอ</a><a href="#pricing">ราคา</a><a href="#reviews">รีวิว</a><a href="#faq">คำถาม</a><a href="#contact">ติดต่อ</a><a class="cta" href="#download">ดาวน์โหลด</a></nav>
 </div></header>
 
-<div class="hero"><div class="wrap">
+<div class="hero"><div class="glow g1"></div><div class="glow g2"></div><div class="wrap">
   <div>
     <h1>งานหลังคาและเหล็กเสริมใน Revit<br>ที่เคยใช้เวลา<em>เป็นวัน</em> เหลือ<em>ไม่กี่นาที</em></h1>
     <p class="lead">RoofMaster สร้างโครงหลังคาไทยครบชุดในปุ่มเดียว · Rebar Master ใส่เหล็กเสริมฐานราก เสา คาน พื้น ทั้งอาคาร — ทำโดยคนเขียนแบบไทย เพื่อคนเขียนแบบไทย</p>
@@ -179,7 +192,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></div>
 
 <section id="products"><div class="wrap">
-  <h2>สินค้า 2 ตัว ใช้ร่วมกันได้ในแท็บเดียว</h2>
+  <div class="kicker">สินค้า</div>
+  <h2>สินค้า 2 ตัว <em class="o">ใช้ร่วมกันได้</em>ในแท็บเดียว</h2>
   <p class="sub">แอดอิน (plugin) ติดตั้งลงใน Autodesk Revit ส่งมอบเป็นไฟล์ดาวน์โหลด ล็อกอินด้วยอีเมลแล้วใช้ได้ทันที ไม่มีสินค้าจัดส่งทางกายภาพ</p>
   <div class="grid two">
     <div class="card product">
@@ -216,7 +230,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></section>
 
 <section id="gallery" class="alt"><div class="wrap">
-  <h2>ผลงานจากโปรแกรม</h2>
+  <div class="kicker">ผลงาน</div>
+  <h2>ผลงานจาก<em class="o">โปรแกรม</em></h2>
   <p class="sub">ภาพจาก Revit หลังกดปุ่ม ไม่ได้แต่งเพิ่ม — แตะรูปเพื่อดูขนาดเต็ม</p>
   <div class="gal">
     <a href="img/roof1.jpg"><img src="img/roof1.jpg" alt="โครงหลังคาปั้นหยา พร้อมอะเส ตะเข้ แป จันทัน" loading="lazy"><span>โครงหลังคาปั้นหยา</span></a>
@@ -231,7 +246,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></section>
 
 <section id="videos"><div class="wrap">
-  <h2>ดูของจริง — วิดีโอสั้นจากงานจริง</h2>
+  <div class="kicker">วิดีโอ</div>
+  <h2>ดูของจริง — <em class="o">วิดีโอสั้น</em>จากงานจริง</h2>
   <p class="sub">แต่ละคลิป 30–45 วินาที ถ่ายจากหน้าจอ Revit ตอนกดปุ่ม ไม่มีตัดต่อเร่งเวลา แตะเพื่อเล่นพร้อมเสียง</p>
   <div class="filter">
     <button class="on" data-f="all">ทั้งหมด</button>
@@ -239,22 +255,23 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
     <button data-f="rebar">เหล็กเสริม</button>
   </div>
   <div class="reels" id="reels">
-    <div class="reel" data-k="roof" data-src="media/clip01.mp4" data-t="แอดอินครบทุกอย่าง — ภาพรวม RoofMaster"><img src="media/clip01.jpg" alt="" loading="lazy"><span class="k">หลังคา</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">แอดอินครบทุกอย่าง</div></div>
-    <div class="reel" data-k="roof" data-src="media/clip02.mp4" data-t="โครงหลังคาเวอร์ชันล่าสุด — อะเส ตะเข้ แป จันทัน ดั้ง"><img src="media/clip02.jpg" alt="" loading="lazy"><span class="k">หลังคา</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">โครงหลังคาครบชุด</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip03.mp4" data-t="เหล็กฐานราก — ใส่ทั้งอาคารจากตาราง F0–F7"><img src="media/clip03.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กฐานราก</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip04.mp4" data-t="ฐานราก F3 — ฐานรากคร่อมแนวหัวเข็ม"><img src="media/clip04.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">ฐานราก F3 คร่อมเข็ม</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip05.mp4" data-t="เสาต่อเนื่องหลายชั้น — ปลอกแบ่งช่วงต่อชั้นอัตโนมัติ"><img src="media/clip05.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เสาต่อเนื่องหลายชั้น</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip06.mp4" data-t="เหล็กเสา — ใส่ใหม่ทับของเดิมได้ทันที"><img src="media/clip06.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กเสา</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip07.mp4" data-t="เหล็กคานวิ่งผ่านเสา — เหล็กบน/ล่าง เสริม ปลอก"><img src="media/clip07.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กคานวิ่งผ่านเสา</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip08.mp4" data-t="เหล็กคานทั้งโครงสร้างในคลิกเดียว"><img src="media/clip08.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กคานทั้งโครงสร้าง</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip09.mp4" data-t="เหล็กพื้น — บน/ล่าง หนวดกุ้ง ขอ 180°"><img src="media/clip09.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กพื้น</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip10.mp4" data-t="ไวร์เมชพื้น — ตัดแผ่นและทาบรอยต่อให้เอง"><img src="media/clip10.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">ไวร์เมชพื้น</div></div>
+    <div class="reel" data-k="roof" data-src="media/clip01.mp4" data-t="แอดอินครบทุกอย่าง — ภาพรวม RoofMaster"><img src="media/clip01.jpg" alt="" loading="lazy"><span class="k">หลังคา</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">แอดอินครบทุกอย่าง</div></div>
+    <div class="reel" data-k="roof" data-src="media/clip02.mp4" data-t="โครงหลังคาเวอร์ชันล่าสุด — อะเส ตะเข้ แป จันทัน ดั้ง"><img src="media/clip02.jpg" alt="" loading="lazy"><span class="k">หลังคา</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">โครงหลังคาครบชุด</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip03.mp4" data-t="เหล็กฐานราก — ใส่ทั้งอาคารจากตาราง F0–F7"><img src="media/clip03.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กฐานราก</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip04.mp4" data-t="ฐานราก F3 — ฐานรากคร่อมแนวหัวเข็ม"><img src="media/clip04.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">ฐานราก F3 คร่อมเข็ม</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip05.mp4" data-t="เสาต่อเนื่องหลายชั้น — ปลอกแบ่งช่วงต่อชั้นอัตโนมัติ"><img src="media/clip05.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เสาต่อเนื่องหลายชั้น</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip06.mp4" data-t="เหล็กเสา — ใส่ใหม่ทับของเดิมได้ทันที"><img src="media/clip06.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กเสา</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip07.mp4" data-t="เหล็กคานวิ่งผ่านเสา — เหล็กบน/ล่าง เสริม ปลอก"><img src="media/clip07.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กคานวิ่งผ่านเสา</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip08.mp4" data-t="เหล็กคานทั้งโครงสร้างในคลิกเดียว"><img src="media/clip08.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กคานทั้งโครงสร้าง</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip09.mp4" data-t="เหล็กพื้น — บน/ล่าง หนวดกุ้ง ขอ 180°"><img src="media/clip09.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กพื้น</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip10.mp4" data-t="ไวร์เมชพื้น — ตัดแผ่นและทาบรอยต่อให้เอง"><img src="media/clip10.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#ffffff"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">ไวร์เมชพื้น</div></div>
   </div>
 </div></section>
 
-<section id="pricing" class="alt"><div class="wrap">
-  <h2>ราคา — ซื้อขาด ไม่มีรายเดือน</h2>
-  <p class="sub">ใช้เวอร์ชันที่ซื้อได้ตลอด · ฟรีอัปเดต 1 ปี · 1 บัญชีใช้ได้ 2 เครื่อง · <b style="color:var(--accent)">ราคาเปิดตัวถึง 31 ตุลาคม 2569</b></p>
+<section id="pricing" class="alt"><div class="glow" style="width:480px;height:480px;right:-160px;top:-100px;opacity:.35"></div><div class="wrap">
+  <div class="kicker">ราคา</div>
+  <h2>ซื้อขาด <em class="o">ไม่มีรายเดือน</em></h2>
+  <p class="sub">ใช้เวอร์ชันที่ซื้อได้ตลอด · ฟรีอัปเดต 1 ปี · 1 บัญชีใช้ได้ 2 เครื่อง · <b style="color:var(--o2)">ราคาเปิดตัวถึง 31 ตุลาคม 2569</b></p>
   <div class="grid three">
     <div class="card price">
       <h3>RoofMaster</h3>
@@ -281,8 +298,9 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   <p class="fine">ราคารวมทุกอย่างแล้ว ผู้ขายยังไม่ได้จดทะเบียนภาษีมูลค่าเพิ่ม จึงออกใบเสร็จรับเงินธรรมดา (ไม่ใช่ใบกำกับภาษี) · สิทธิ์อัปเดตปีถัดไปเป็นตัวเลือกเสริม ไม่บังคับ ไม่ต่อก็ใช้เวอร์ชันเดิมได้ตลอด</p>
 </div></section>
 
-<section id="download"><div class="wrap">
-  <h2>ดาวน์โหลดและติดตั้ง</h2>
+<section id="download"><div class="glow" style="width:420px;height:420px;left:-180px;bottom:-160px;opacity:.3"></div><div class="wrap">
+  <div class="kicker">ดาวน์โหลด</div>
+  <h2>ดาวน์โหลดและ<em class="o">ติดตั้ง</em></h2>
   <p class="sub">ชุดติดตั้งเดียวมีทั้ง RoofMaster และ Rebar Master ติดตั้งให้ทุกรุ่น Revit ที่มีในเครื่องอัตโนมัติ — ล็อกอินแล้วใช้ได้เฉพาะแพ็กที่ซื้อ</p>
   <div class="dl">
     <div class="card">
@@ -302,7 +320,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></section>
 
 <section id="reviews" class="alt"><div class="wrap">
-  <h2>รีวิวจากผู้ใช้จริง</h2>
+  <div class="kicker">รีวิว</div>
+  <h2>รีวิวจาก<em class="o">ผู้ใช้จริง</em></h2>
   <p class="sub">ข้อความจากลูกค้าที่ส่งมาทาง LINE (เบลอชื่อและรูปโปรไฟล์เพื่อความเป็นส่วนตัว)</p>
   <div class="reviews">
     <div class="rv"><img src="img/review4.jpg" alt="รีวิว: สะดวกดีครับ ขอบคุณสำหรับปลั๊กอินดีๆ ประหยัดเวลาได้เยอะ"><p class="q">ผู้รับเหมา · ใช้ RoofMaster กับบ้านชั้นเดียวปั้นหยา</p></div>
@@ -312,7 +331,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <h2>คำถามที่พบบ่อย</h2>
+  <div class="kicker">FAQ</div>
+  <h2>คำถามที่<em class="o">พบบ่อย</em></h2>
   <details><summary>ต้องซื้อก่อนถึงจะใช้ได้ใช่ไหม?</summary><p>ใช่ ดาวน์โหลดและติดตั้งได้เลย ล็อกอินแล้วกด "ซื้อ" เลือกแพ็กที่ต้องการ ชำระผ่าน QR แล้วใช้ได้ทันที ดูตัวอย่างการทำงานได้จากวิดีโอบนหน้านี้ก่อนตัดสินใจ</p></details>
   <details><summary>ใช้กับ Revit รุ่นไหนได้บ้าง?</summary><p>2024, 2025, 2026 และ 2027 ชุดติดตั้งเดียวกัน ตัวติดตั้งจะหารุ่นที่มีในเครื่องแล้วลงให้เอง</p></details>
   <details><summary>ซื้อขาดแล้วปีหน้าต้องจ่ายอีกไหม?</summary><p>ไม่ต้อง ใช้เวอร์ชันที่ซื้อได้ตลอด สิทธิ์อัปเดตฟรี 1 ปี หลังจากนั้นถ้าอยากได้ฟีเจอร์ใหม่ค่อยต่อสิทธิ์อัปเดต (ไม่บังคับ)</p></details>
@@ -324,7 +344,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></section>
 
 <section id="policy" class="policy"><div class="wrap">
-  <h2>นโยบายและข้อกำหนด</h2>
+  <div class="kicker">นโยบาย</div>
+  <h2>นโยบายและ<em class="o">ข้อกำหนด</em></h2>
   <h3>การส่งมอบ</h3>
   <p>สินค้าเป็นซอฟต์แวร์ดิจิทัล ส่งมอบเป็นไฟล์ดาวน์โหลด สิทธิ์การใช้งานเปิดให้อัตโนมัติในบัญชีของท่านทันทีที่ระบบยืนยันการชำระเงิน (โดยปกติภายใน 1 นาที) หากสิทธิ์ยังไม่เปิดภายใน 24 ชั่วโมง โปรดติดต่อเราพร้อมอีเมลที่ใช้ล็อกอิน</p>
   <h3>การคืนเงิน</h3>
@@ -342,7 +363,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <h2>ติดต่อ / ผู้ขาย</h2>
+  <div class="kicker">ติดต่อ</div>
+  <h2>ติดต่อ / <em class="o">ผู้ขาย</em></h2>
   <div class="card contact">
     <table>
       <tr><th>ชื่อธุรกิจ</th><td>REVOTECH (ผู้ประกอบการบุคคลธรรมดา — นายธนะชัย จำปา)</td></tr>
