@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REVOTECH — แอดอิน Revit สำหรับงานหลังคาและเหล็กเสริมมาตรฐานไทย</title>
+<meta name="description" content="RoofMaster สร้างโครงหลังคาไทยอัตโนมัติ · Rebar Master ใส่เหล็กเสริมคาน เสา พื้น ฐานราก ตามมาตรฐานไทย — แอดอินสำหรับ Autodesk Revit 2024–2027 ซื้อขาด ใช้ได้ตลอด">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f172a;--panel:#111c33;--card:#172340;--line:#24345a;--text:#e6ebf5;--muted:#9fb0cc;--accent:#f59e0b;--accent2:#38bdf8;--maxw:1080px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent2)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(15,23,42,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.12em;font-size:1.25rem;color:#fff;text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.95rem}
+nav a:hover{color:#fff}
+.hero{padding:72px 0 56px;text-align:center}
+.hero h1{font-size:clamp(1.8rem,4.5vw,3rem);font-weight:800;line-height:1.25;margin:0 0 16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:720px;margin:0 auto 28px}
+.btn{display:inline-block;padding:12px 26px;border-radius:10px;font-weight:700;text-decoration:none;margin:6px}
+.btn.primary{background:var(--accent);color:#1a1200}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.badge{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--muted)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:20px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{margin:0 0 6px;font-size:1.25rem}
+.card p.lead{color:var(--muted);margin:0}
+.card .tag{display:inline-block;font-size:.8rem;color:var(--accent2);border:1px solid var(--accent2);border-radius:6px;padding:1px 8px;margin-bottom:12px}
+.card ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.card li{margin:5px 0}
+.price .amt{font-size:2.1rem;font-weight:800;color:#fff}
+.price .was{color:var(--muted);text-decoration:line-through;margin-left:8px;font-size:1rem}
+.price .note{color:var(--accent);font-size:.9rem;font-weight:600;margin:4px 0 0}
+.price.best{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.steps{counter-reset:s}
+.steps .card{position:relative;padding-left:70px}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:22px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#1a1200;font-weight:800;display:flex;align-items:center;justify-content:center}
+.policy h3{margin:22px 0 6px;font-size:1.1rem}
+.policy p,.policy li{color:var(--muted)}
+.fine{color:var(--muted);font-size:.9rem;margin-top:18px}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500;width:34%}
+.contact a{font-weight:700}
+footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:640px){nav{display:none}.hero{padding:48px 0 36px}section{padding:40px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">REVO<span>TECH</span></a>
+  <nav><a href="#products">สินค้า</a><a href="#pricing">ราคา</a><a href="#howto">วิธีซื้อ</a><a href="#policy">นโยบาย</a><a href="#contact">ติดต่อ</a></nav>
+</div></header>
+
+<div class="hero wrap">
+  <h1>แอดอิน Revit ที่ทำงาน<em>หลังคา</em>และ<em>เหล็กเสริม</em><br>ตามมาตรฐานไทยให้อัตโนมัติ</h1>
+  <p>สร้างโครงหลังคาครบชุด และใส่เหล็กเสริมคาน เสา พื้น ฐานราก ในไม่กี่คลิก — ออกแบบสำหรับสถาปนิกและวิศวกรโครงสร้างในประเทศไทย</p>
+  <a class="btn primary" href="#pricing">ดูราคา</a>
+  <a class="btn ghost" href="#contact">ติดต่อเรา</a>
+  <div class="badges">
+    <span class="badge">Autodesk Revit 2024 · 2025 · 2026 · 2027</span>
+    <span class="badge">ซื้อขาด ใช้ได้ตลอด</span>
+    <span class="badge">ฟรีอัปเดต 1 ปี</span>
+    <span class="badge">1 บัญชี ใช้ได้ 2 เครื่อง</span>
+  </div>
+</div>
+
+<section id="products"><div class="wrap">
+  <h2>สินค้า</h2>
+  <p class="sub">แอดอิน (plugin) ติดตั้งลงใน Autodesk Revit ส่งมอบเป็นไฟล์ดาวน์โหลด ไม่มีสินค้าจัดส่งทางกายภาพ</p>
+  <div class="grid two">
+    <div class="card">
+      <span class="tag">RoofMaster</span>
+      <h3>โครงหลังคาไทยอัตโนมัติ</h3>
+      <p class="lead">เลือกหลังคาในโมเดล ติ๊กขั้นตอน ใส่ระยะ กดสร้าง — ได้โครงหลังคาครบทั้งชุดพร้อมตัดปลายเข้ามุม</p>
+      <ul>
+        <li>ตะเข้สัน · อกไก่ · แป · ตะเข้ราง · รางน้ำ · จันทัน · ดั้ง · อะเส</li>
+        <li>รองรับหลังคาปั้นหยา จั่ว ทรงโมเดิร์น หลังคาต่างระดับ</li>
+        <li>Roof Cover: แผ่นหลังคา ครอบสัน ครอบข้าง เชิงชาย</li>
+        <li>ย้อนกลับทั้งชุดได้ด้วย Ctrl+Z ครั้งเดียว</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Rebar Master</span>
+      <h3>เหล็กเสริมตามมาตรฐานไทย</h3>
+      <p class="lead">ตั้งค่าเหล็ก RB/DB แบบไทยครั้งเดียว แล้วใส่เหล็กเสริมให้ทั้งอาคารตามตารางเหล็กที่ใช้กันจริงในแบบก่อสร้างไทย</p>
+      <ul>
+        <li>เหล็กฐานราก ฐ.0–ฐ.7 · ตะกร้อ · เหล็กยืนลงฐานราก</li>
+        <li>เหล็กเสา ปลอกถี่/ห่าง ต่อทาบ · เหล็กคาน เสริมบน/ล่าง ปลอก</li>
+        <li>เหล็กพื้น บน/ล่าง หนวดกุ้ง ไวร์เมช</li>
+        <li>ทุกปุ่มตรวจก่อนว่าใส่ลงได้จริงกับหน้าตัดในโมเดล</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2>ราคา</h2>
+  <p class="sub">ซื้อขาด ใช้เวอร์ชันที่ซื้อได้ตลอด · ฟรีอัปเดต 1 ปี · 1 บัญชีใช้ได้ 2 เครื่อง · ราคาเปิดตัวถึง 31 ตุลาคม 2569</p>
+  <div class="grid three">
+    <div class="card price">
+      <h3>RoofMaster</h3>
+      <div><span class="amt">฿2,590</span></div>
+      <p class="note">ราคาเปิดตัว</p>
+      <ul><li>โครงหลังคา + Roof Cover</li><li>Revit 2024–2027</li></ul>
+    </div>
+    <div class="card price">
+      <h3>Rebar Master</h3>
+      <div><span class="amt">฿3,490</span><span class="was">฿4,590</span></div>
+      <p class="note">ราคาเปิดตัว</p>
+      <ul><li>ฐานราก เสา คาน พื้น</li><li>Revit 2024–2027</li></ul>
+    </div>
+    <div class="card price best">
+      <h3>Suite (ทั้งสองอย่าง)</h3>
+      <div><span class="amt">฿4,590</span><span class="was">฿5,900</span></div>
+      <p class="note">คุ้มที่สุด — ราคาเปิดตัว</p>
+      <ul><li>RoofMaster + Rebar Master</li><li>ลูกค้า RoofMaster เดิม อัปเกรดเป็น Suite ฿2,800</li></ul>
+    </div>
+  </div>
+  <p class="fine">ราคารวมทุกอย่างแล้ว ผู้ขายยังไม่ได้จดทะเบียนภาษีมูลค่าเพิ่ม จึงออกใบเสร็จรับเงินธรรมดา (ไม่ใช่ใบกำกับภาษี) · สิทธิ์อัปเดตปีถัดไปเป็นตัวเลือกเสริม ไม่บังคับ</p>
+</div></section>
+
+<section id="howto"><div class="wrap">
+  <h2>วิธีซื้อและเปิดใช้งาน</h2>
+  <p class="sub">การชำระเงินทำภายในโปรแกรม ไม่ต้องกรอกบัตรบนเว็บไซต์</p>
+  <div class="grid three steps">
+    <div class="card"><h3>ติดตั้งแอดอิน</h3><p class="lead">ขอลิงก์ดาวน์โหลดชุดติดตั้งทาง LINE หรืออีเมล ดับเบิลคลิก ติดตั้ง.bat แล้วเปิด Revit จะเห็นแท็บ REVOTECH</p></div>
+    <div class="card"><h3>ล็อกอินด้วยอีเมล</h3><p class="lead">กดปุ่ม "ล็อกอิน" กรอกอีเมล รับรหัส 6 หลักทางอีเมล ไม่ต้องตั้งรหัสผ่าน</p></div>
+    <div class="card"><h3>เลือกแพ็กและชำระเงิน</h3><p class="lead">กด "ซื้อ" เลือกแพ็ก สแกน QR PromptPay จากแอปธนาคาร ระบบเปิดสิทธิ์ให้อัตโนมัติทันทีที่ชำระสำเร็จ พร้อมออกใบเสร็จ</p></div>
+  </div>
+</div></section>
+
+<section id="policy" class="policy"><div class="wrap">
+  <h2>นโยบายและข้อกำหนด</h2>
+  <h3>การส่งมอบ</h3>
+  <p>สินค้าเป็นซอฟต์แวร์ดิจิทัล ส่งมอบเป็นไฟล์ดาวน์โหลด สิทธิ์การใช้งานเปิดให้อัตโนมัติในบัญชีของท่านทันทีที่ระบบยืนยันการชำระเงิน (โดยปกติภายใน 1 นาที) หากสิทธิ์ยังไม่เปิดภายใน 24 ชั่วโมง โปรดติดต่อเราพร้อมอีเมลที่ใช้ล็อกอิน</p>
+  <h3>การคืนเงิน</h3>
+  <p>หากแอดอินไม่สามารถทำงานกับ Revit เวอร์ชันที่รองรับบนเครื่องของท่านได้ และเราแก้ไขให้ไม่ได้ ขอคืนเงินเต็มจำนวนได้ภายใน 30 วันนับจากวันชำระเงิน โดยแจ้งทาง LINE หรืออีเมลพร้อมเลขที่ใบเสร็จ เงินจะคืนกลับช่องทางที่ชำระภายใน 7–14 วันทำการ หลังคืนเงินสิทธิ์การใช้งานจะถูกยกเลิก</p>
+  <h3>สิทธิ์การใช้งาน</h3>
+  <ul>
+    <li>ซื้อขาด: ใช้เวอร์ชันที่ซื้อได้ไม่จำกัดเวลา · ได้รับอัปเดตฟรี 1 ปีนับจากวันซื้อ</li>
+    <li>1 บัญชี (อีเมล) ใช้ได้พร้อมกัน 2 เครื่อง ย้ายเครื่องได้เองในหน้าบัญชี</li>
+    <li>ต้องเชื่อมต่ออินเทอร์เน็ตอย่างน้อยทุก 7 วันเพื่อยืนยันสิทธิ์ ระหว่างนั้นใช้ออฟไลน์ได้</li>
+    <li>ห้ามแจกจ่าย ให้เช่า หรือแก้ไขดัดแปลงซอฟต์แวร์ · ห้ามใช้บัญชีร่วมกันหลายคน</li>
+    <li>ซอฟต์แวร์เป็นเครื่องมือช่วยเขียนแบบ ผู้ใช้ต้องตรวจสอบผลลัพธ์กับแบบและมาตรฐานที่ใช้จริงก่อนนำไปก่อสร้าง</li>
+  </ul>
+  <h3>ความเป็นส่วนตัว</h3>
+  <p>เราเก็บเฉพาะอีเมล ชื่อ/ที่อยู่สำหรับออกใบเสร็จ (ถ้าท่านกรอก) รหัสเครื่องที่ล็อกอิน และประวัติการชำระเงิน เพื่อใช้ยืนยันสิทธิ์และออกใบเสร็จเท่านั้น ไม่ขายหรือส่งต่อข้อมูลให้บุคคลอื่น การชำระเงินดำเนินการผ่านผู้ให้บริการรับชำระเงินที่ได้รับอนุญาต เราไม่เห็นและไม่เก็บข้อมูลบัตรหรือบัญชีธนาคารของท่าน ขอลบข้อมูลได้โดยติดต่อเราทางอีเมล</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>ติดต่อ / ผู้ขาย</h2>
+  <div class="card contact">
+    <table>
+      <tr><th>ชื่อธุรกิจ</th><td>REVOTECH (ผู้ประกอบการบุคคลธรรมดา — นายธนะชัย จำปา)</td></tr>
+      <tr><th>ที่ตั้ง</th><td>ต.ช้างเผือก อ.เมืองเชียงใหม่ จ.เชียงใหม่ 50300</td></tr>
+      <tr><th>LINE</th><td><a href="https://line.me/ti/p/~tanachai47">tanachai47</a> (ตอบเร็วที่สุด)</td></tr>
+      <tr><th>อีเมล</th><td><a href="mailto:tanachai.jampa@gmail.com">tanachai.jampa@gmail.com</a></td></tr>
+      <tr><th>เวลาทำการ</th><td>ทุกวัน 09:00–20:00 น.</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2569 REVOTECH · revotechth.com · Autodesk และ Revit เป็นเครื่องหมายการค้าของ Autodesk, Inc. REVOTECH ไม่มีส่วนเกี่ยวข้องกับ Autodesk</div></footer>
+</body>
+</html>
