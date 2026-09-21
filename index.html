@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REVOTECH — แอดอิน Revit หลังคาไทย + เหล็กเสริม กดปุ่มเดียว</title>
-<meta name="description" content="RoofMaster สร้างโครงหลังคาไทยทั้งชุดในปุ่มเดียว · Rebar Master ใส่เหล็กเสริมฐานราก เสา คาน พื้น ตามแบบก่อสร้างไทย — แอดอิน Autodesk Revit 2024–2027 ซื้อขาด ฟรีอัปเดต 1 ปี">
+<meta name="description" content="RoofMaster สร้างโครงหลังคาไทยทั้งชุดในปุ่มเดียว · Rebar Master ใส่เหล็กเสริมฐานราก เสา คาน พื้น ทั้งอาคาร — แอดอิน Autodesk Revit 2024–2027 ซื้อขาด ฟรีอัปเดต 1 ปี">
 <meta property="og:title" content="REVOTECH — แอดอิน Revit หลังคาไทย + เหล็กเสริม">
 <meta property="og:description" content="เขียนโครงหลังคาและเหล็กเสริมทั้งอาคารในไม่กี่คลิก แทนที่งานเป็นวันด้วยไม่กี่นาที">
-<meta property="og:image" content="https://revotechth.com/img/shot_roof_house.jpg">
+<meta property="og:image" content="https://revotechth.com/img/roof2.jpg">
 <meta property="og:url" content="https://revotechth.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +65,7 @@ h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;margin:0 0 8px}
 .card.product img{border-radius:12px;margin-bottom:16px;border:1px solid var(--line)}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:36px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
 .stat b{display:block;font-size:1.7rem;font-weight:900;color:#fff}
 .stat span{color:var(--muted);font-size:.9rem}
@@ -83,6 +83,14 @@ h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;margin:0 0 8px}
 .filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
 .filter button{background:var(--card);border:1px solid var(--line);color:var(--muted);padding:7px 16px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.9rem}
 .filter button.on{background:var(--accent);border-color:var(--accent);color:#1a1200;font-weight:700}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.gal a{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:contain;padding:8px;transition:.2s}
+.gal a:hover img{transform:scale(1.04)}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:.9rem;font-weight:600}
+.lb img{max-height:90vh;max-width:96vw;border-radius:12px;background:#fff}
 
 /* lightbox */
 .lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
@@ -104,7 +112,7 @@ h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800;margin:0 0 8px}
 .steps .card::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:24px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#1a1200;font-weight:900;display:flex;align-items:center;justify-content:center}
 
 /* reviews */
-.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,420px));gap:16px}
 .rv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
 .rv img{border-radius:10px;width:100%}
 .rv .q{margin:12px 0 0;color:var(--muted);font-size:.92rem}
@@ -148,14 +156,14 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 <body>
 <header><div class="wrap">
   <a class="logo" href="#"><svg viewBox="0 0 32 32" fill="none"><path d="M3 18 16 6l13 12" stroke="#f5a524" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 17v9h16v-9" stroke="#e8edf7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>REVO<span>TECH</span></a>
-  <nav><a href="#products">สินค้า</a><a href="#videos">วิดีโอ</a><a href="#pricing">ราคา</a><a href="#reviews">รีวิว</a><a href="#faq">คำถาม</a><a href="#contact">ติดต่อ</a><a class="cta" href="#download">ดาวน์โหลด</a></nav>
+  <nav><a href="#products">สินค้า</a><a href="#gallery">ผลงาน</a><a href="#videos">วิดีโอ</a><a href="#pricing">ราคา</a><a href="#reviews">รีวิว</a><a href="#faq">คำถาม</a><a href="#contact">ติดต่อ</a><a class="cta" href="#download">ดาวน์โหลด</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
   <div>
     <h1>งานหลังคาและเหล็กเสริมใน Revit<br>ที่เคยใช้เวลา<em>เป็นวัน</em> เหลือ<em>ไม่กี่นาที</em></h1>
-    <p class="lead">RoofMaster สร้างโครงหลังคาไทยครบชุดในปุ่มเดียว · Rebar Master ใส่เหล็กเสริมฐานราก เสา คาน พื้น ทั้งอาคารตามแบบก่อสร้างไทย — ทำโดยคนเขียนแบบไทย เพื่อคนเขียนแบบไทย</p>
-    <a class="btn primary" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>ดาวน์โหลดฟรี ลองก่อนซื้อ</a>
+    <p class="lead">RoofMaster สร้างโครงหลังคาไทยครบชุดในปุ่มเดียว · Rebar Master ใส่เหล็กเสริมฐานราก เสา คาน พื้น ทั้งอาคาร — ทำโดยคนเขียนแบบไทย เพื่อคนเขียนแบบไทย</p>
+    <a class="btn primary" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>ดาวน์โหลดชุดติดตั้ง</a>
     <a class="btn ghost" href="#videos">ดูวิดีโอตัวอย่าง</a>
     <div class="badges">
       <span class="badge">Revit <b>2024 · 2025 · 2026 · 2027</b></span>
@@ -165,8 +173,8 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
     </div>
   </div>
   <div class="phone">
-    <video src="media/clip01.mp4" poster="media/clip01.jpg" autoplay muted loop playsinline></video>
-    <div class="cap">▶ แอดอินครบทุกอย่าง · 36 วินาที</div>
+    <video src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline></video>
+    <div class="cap">▶ เปิดตัวแอดอินเหล็กเสริม · 30 วินาที</div>
   </div>
 </div></div>
 
@@ -175,7 +183,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   <p class="sub">แอดอิน (plugin) ติดตั้งลงใน Autodesk Revit ส่งมอบเป็นไฟล์ดาวน์โหลด ล็อกอินด้วยอีเมลแล้วใช้ได้ทันที ไม่มีสินค้าจัดส่งทางกายภาพ</p>
   <div class="grid two">
     <div class="card product">
-      <img src="img/shot_roof_house.jpg" alt="โครงหลังคาที่ RoofMaster สร้างให้บนบ้านชั้นเดียว" loading="lazy">
+      <img src="img/roof2.jpg" alt="โครงหลังคาปั้นหยาต่างระดับที่ RoofMaster สร้างให้" loading="lazy">
       <span class="tag">ROOFMASTER</span>
       <h3>โครงหลังคาไทยอัตโนมัติ</h3>
       <p class="lead">เลือกหลังคาในโมเดล ติ๊กขั้นตอน ใส่ระยะ กดสร้าง — ได้โครงหลังคาครบทั้งชุดพร้อมตัดปลายเข้ามุมให้เรียบร้อย</p>
@@ -187,13 +195,14 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
       </ul>
     </div>
     <div class="card product">
-      <img src="media/clip08.jpg" alt="เหล็กเสริมคานทั้งโครงสร้างที่ Rebar Master ใส่ให้" loading="lazy" style="aspect-ratio:16/9;object-fit:cover;object-position:center 35%">
+      <img src="img/rebar1.jpg" alt="เหล็กเสริมฐานราก เสา คาน พื้น ทั้งอาคารที่ Rebar Master ใส่ให้" loading="lazy">
       <span class="tag">REBAR MASTER</span>
-      <h3>เหล็กเสริมตามแบบก่อสร้างไทย</h3>
-      <p class="lead">ตั้งค่าเหล็ก RB/DB แบบไทยครั้งเดียว แล้วใส่เหล็กเสริมทั้งอาคารตามตารางเหล็กที่ใช้กันจริงในแบบบ้านไทย</p>
+      <h3>เหล็กเสริมทั้งอาคารในไม่กี่คลิก</h3>
+      <p class="lead">ตั้งค่าเหล็ก RB/DB ครั้งเดียว แล้วใส่เหล็กเสริมฐานราก เสา คาน พื้น ตามค่าที่กรอก โปรแกรมตรวจให้ว่าใส่ลงหน้าตัดได้จริง</p>
       <ul>
-        <li>ฐานราก ฐ.0–ฐ.7 · ตะกร้อ · เหล็กยืนลงฐานราก · ฐานรากคร่อมเข็ม</li>
-        <li>เสา ปลอกถี่/ห่าง ต่อทาบ เสาต่อเนื่องหลายชั้น · คานวิ่งผ่านเสา เสริมบน/ล่าง</li>
+        <li>ฐานราก F0–F7 · ตะกร้อ หงาย/คว่ำ/ตัว C · เหล็กยืนลงฐานราก · ฐานรากคร่อมเข็ม</li>
+        <li>เสา ปลอกถี่/ห่าง ต่อทาบ เสาต่อเนื่องหลายชั้น</li>
+        <li>คาน เหล็กบน/ล่าง เหล็กเสริมพิเศษ ปลอก ปลายงอ คานวิ่งผ่านเสาหลายช่วง ใส่ทั้งโครงสร้างคลิกเดียว</li>
         <li>พื้น บน/ล่าง หนวดกุ้ง ไวร์เมชทาบอัตโนมัติ</li>
         <li>ทุกปุ่มตรวจก่อนว่าใส่ลงได้จริงกับหน้าตัดในโมเดล</li>
       </ul>
@@ -201,13 +210,27 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   </div>
   <div class="stats">
     <div class="stat"><b>1 คลิก</b><span>ต่อหลังคา 1 ผืน หรือเหล็ก 1 ชุดโครงสร้าง</span></div>
-    <div class="stat"><b>30+</b><span>ผู้ใช้จริงในสำนักงานออกแบบและผู้รับเหมา</span></div>
     <div class="stat"><b>4 รุ่น</b><span>Revit 2024 ถึง 2027 ชุดติดตั้งเดียว</span></div>
-    <div class="stat"><b>0 บาท</b><span>ลองใช้ก่อน ซื้อเมื่อพอใจ</span></div>
+    <div class="stat"><b>1 ปี</b><span>อัปเดตฟรี ซื้อครั้งเดียวใช้ได้ตลอด</span></div>
   </div>
 </div></section>
 
-<section id="videos" class="alt"><div class="wrap">
+<section id="gallery" class="alt"><div class="wrap">
+  <h2>ผลงานจากโปรแกรม</h2>
+  <p class="sub">ภาพจาก Revit หลังกดปุ่ม ไม่ได้แต่งเพิ่ม — แตะรูปเพื่อดูขนาดเต็ม</p>
+  <div class="gal">
+    <a href="img/roof1.jpg"><img src="img/roof1.jpg" alt="โครงหลังคาปั้นหยา พร้อมอะเส ตะเข้ แป จันทัน" loading="lazy"><span>โครงหลังคาปั้นหยา</span></a>
+    <a href="img/roof2.jpg"><img src="img/roof2.jpg" alt="โครงหลังคาปั้นหยาต่างระดับ" loading="lazy"><span>หลังคาต่างระดับ</span></a>
+    <a href="img/roof3.jpg"><img src="img/roof3.jpg" alt="โครงหลังคาบนเสา มีดั้งและอะเส" loading="lazy"><span>ดั้ง + อะเสบนหัวเสา</span></a>
+    <a href="img/roof4.jpg"><img src="img/roof4.jpg" alt="โครงหลังคาปั้นหยาตัดปลายเข้ามุม" loading="lazy"><span>ตัดปลายเข้ามุมให้เอง</span></a>
+    <a href="img/rebar1.jpg"><img src="img/rebar1.jpg" alt="เหล็กเสริมทั้งอาคาร ฐานราก เสา คาน พื้น" loading="lazy"><span>เหล็กเสริมทั้งอาคาร</span></a>
+    <a href="img/rebar2.jpg"><img src="img/rebar2.jpg" alt="เหล็กคานและเสาต่อกัน" loading="lazy"><span>เหล็กคาน–เสาต่อกัน</span></a>
+    <a href="img/rebar3.jpg"><img src="img/rebar3.jpg" alt="เหล็กพื้นและคานหลายชั้น" loading="lazy"><span>เหล็กพื้น + คานหลายชั้น</span></a>
+    <a href="img/rebar4.jpg"><img src="img/rebar4.jpg" alt="เหล็กฐานรากและเสาต่อเนื่อง" loading="lazy"><span>ฐานราก + เสาต่อเนื่อง</span></a>
+  </div>
+</div></section>
+
+<section id="videos"><div class="wrap">
   <h2>ดูของจริง — วิดีโอสั้นจากงานจริง</h2>
   <p class="sub">แต่ละคลิป 30–45 วินาที ถ่ายจากหน้าจอ Revit ตอนกดปุ่ม ไม่มีตัดต่อเร่งเวลา แตะเพื่อเล่นพร้อมเสียง</p>
   <div class="filter">
@@ -218,7 +241,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   <div class="reels" id="reels">
     <div class="reel" data-k="roof" data-src="media/clip01.mp4" data-t="แอดอินครบทุกอย่าง — ภาพรวม RoofMaster"><img src="media/clip01.jpg" alt="" loading="lazy"><span class="k">หลังคา</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">แอดอินครบทุกอย่าง</div></div>
     <div class="reel" data-k="roof" data-src="media/clip02.mp4" data-t="โครงหลังคาเวอร์ชันล่าสุด — อะเส ตะเข้ แป จันทัน ดั้ง"><img src="media/clip02.jpg" alt="" loading="lazy"><span class="k">หลังคา</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">โครงหลังคาครบชุด</div></div>
-    <div class="reel" data-k="rebar" data-src="media/clip03.mp4" data-t="เหล็กฐานราก — ใส่ทั้งอาคารจากตาราง ฐ.0–ฐ.7"><img src="media/clip03.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กฐานราก</div></div>
+    <div class="reel" data-k="rebar" data-src="media/clip03.mp4" data-t="เหล็กฐานราก — ใส่ทั้งอาคารจากตาราง F0–F7"><img src="media/clip03.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กฐานราก</div></div>
     <div class="reel" data-k="rebar" data-src="media/clip04.mp4" data-t="ฐานราก F3 — ฐานรากคร่อมแนวหัวเข็ม"><img src="media/clip04.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">ฐานราก F3 คร่อมเข็ม</div></div>
     <div class="reel" data-k="rebar" data-src="media/clip05.mp4" data-t="เสาต่อเนื่องหลายชั้น — ปลอกแบ่งช่วงต่อชั้นอัตโนมัติ"><img src="media/clip05.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เสาต่อเนื่องหลายชั้น</div></div>
     <div class="reel" data-k="rebar" data-src="media/clip06.mp4" data-t="เหล็กเสา — ใส่ใหม่ทับของเดิมได้ทันที"><img src="media/clip06.jpg" alt="" loading="lazy"><span class="k">เหล็กเสริม</span><div class="play"><span><svg viewBox="0 0 24 24" fill="#1a1200"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="lbl">เหล็กเสา</div></div>
@@ -229,7 +252,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   </div>
 </div></section>
 
-<section id="pricing"><div class="wrap">
+<section id="pricing" class="alt"><div class="wrap">
   <h2>ราคา — ซื้อขาด ไม่มีรายเดือน</h2>
   <p class="sub">ใช้เวอร์ชันที่ซื้อได้ตลอด · ฟรีอัปเดต 1 ปี · 1 บัญชีใช้ได้ 2 เครื่อง · <b style="color:var(--accent)">ราคาเปิดตัวถึง 31 ตุลาคม 2569</b></p>
   <div class="grid three">
@@ -251,14 +274,14 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
       <h3>Suite — ทั้งสองอย่าง</h3>
       <div><span class="amt">฿4,590</span><span class="was">฿5,900</span></div>
       <p class="note">ประหยัด ฿1,490 เทียบซื้อแยก</p>
-      <ul><li>RoofMaster + Rebar Master</li><li>Revit 2024–2027</li><li>ลูกค้า RoofMaster เดิม อัปเกรดเป็น Suite เพียง ฿2,800</li></ul>
+      <ul><li>RoofMaster + Rebar Master</li><li>Revit 2024–2027</li><li>อัปเดตฟรี 1 ปี</li></ul>
       <a class="btn primary" href="#download">ดาวน์โหลดแล้วซื้อในโปรแกรม</a>
     </div>
   </div>
   <p class="fine">ราคารวมทุกอย่างแล้ว ผู้ขายยังไม่ได้จดทะเบียนภาษีมูลค่าเพิ่ม จึงออกใบเสร็จรับเงินธรรมดา (ไม่ใช่ใบกำกับภาษี) · สิทธิ์อัปเดตปีถัดไปเป็นตัวเลือกเสริม ไม่บังคับ ไม่ต่อก็ใช้เวอร์ชันเดิมได้ตลอด</p>
 </div></section>
 
-<section id="download" class="alt"><div class="wrap">
+<section id="download"><div class="wrap">
   <h2>ดาวน์โหลดและติดตั้ง</h2>
   <p class="sub">ชุดติดตั้งเดียวมีทั้ง RoofMaster และ Rebar Master ติดตั้งให้ทุกรุ่น Revit ที่มีในเครื่องอัตโนมัติ — ล็อกอินแล้วใช้ได้เฉพาะแพ็กที่ซื้อ</p>
   <div class="dl">
@@ -267,7 +290,6 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
       <p class="lead">ไฟล์ zip · Windows 10/11 · ไม่ต้องติดตั้งโปรแกรมเสริมอื่น</p>
       <a class="btn primary" href="https://drive.google.com/drive/folders/1V1fXEpAvotxG93Wu5L1WkeNuJZH3dhC6?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3"/></svg>ดาวน์โหลดชุดติดตั้ง</a>
       <a class="btn ghost line-btn" href="https://line.me/ti/p/~tanachai47" target="_blank" rel="noopener">ขอลิงก์ทาง LINE</a>
-      <p class="fine" style="margin-top:14px">ถ้า Windows เตือน "Windows protected your PC" กด <b>More info → Run anyway</b> (ไฟล์ยังไม่ได้ซื้อใบรับรองเซ็นโค้ด เป็นเรื่องปกติของแอดอินรายย่อย)</p>
     </div>
     <div>
       <div class="grid three steps" style="grid-template-columns:1fr">
@@ -279,20 +301,18 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   </div>
 </div></section>
 
-<section id="reviews"><div class="wrap">
+<section id="reviews" class="alt"><div class="wrap">
   <h2>รีวิวจากผู้ใช้จริง</h2>
   <p class="sub">ข้อความจากลูกค้าที่ส่งมาทาง LINE (เบลอชื่อและรูปโปรไฟล์เพื่อความเป็นส่วนตัว)</p>
   <div class="reviews">
-    <div class="rv"><img src="img/review4.jpg" alt="รีวิว: สะดวกดีครับ ขอบคุณสำหรับปลั๊กอินดีๆ ประหยัดเวลาได้เยอะ"><p class="q">ผู้รับเหมา · ใช้ RoofMaster กับบ้านชั้นเดียวปั้นหยา</p></div>
     <div class="rv"><img src="img/review2.jpg" alt="รีวิว: ปกติผมเขียนเป็นวัน ขอบคุณครับ"><p class="q">ผู้เขียนแบบ · "ปกติผมเขียนเป็นวัน"</p></div>
     <div class="rv"><img src="img/review3.jpg" alt="รีวิว: เทสดูแล้ว ประทับใจมากครับ"><p class="q">ทดลองใช้ก่อนซื้อ</p></div>
-    <div class="rv"><img src="img/review1.jpg" alt="รีวิว: หลังคาปั้นหยา สบายเลยครับ เป็นปลั๊กอินที่สุดจริง"><p class="q">ขอเพิ่มหลังคาทรงโมเดิร์น — ทำให้แล้วในเวอร์ชันปัจจุบัน</p></div>
   </div>
 </div></section>
 
-<section id="faq" class="alt"><div class="wrap">
+<section id="faq"><div class="wrap">
   <h2>คำถามที่พบบ่อย</h2>
-  <details><summary>ลองก่อนซื้อได้ไหม?</summary><p>ได้ ดาวน์โหลดและติดตั้งได้ฟรี ล็อกอินแล้วเปิดหน้าซื้อดูราคาได้ ถ้าอยากทดลองกับงานจริงก่อน ทักมาทาง LINE จะเปิดสิทธิ์ทดลองให้</p></details>
+  <details><summary>ต้องซื้อก่อนถึงจะใช้ได้ใช่ไหม?</summary><p>ใช่ ดาวน์โหลดและติดตั้งได้เลย ล็อกอินแล้วกด "ซื้อ" เลือกแพ็กที่ต้องการ ชำระผ่าน QR แล้วใช้ได้ทันที ดูตัวอย่างการทำงานได้จากวิดีโอบนหน้านี้ก่อนตัดสินใจ</p></details>
   <details><summary>ใช้กับ Revit รุ่นไหนได้บ้าง?</summary><p>2024, 2025, 2026 และ 2027 ชุดติดตั้งเดียวกัน ตัวติดตั้งจะหารุ่นที่มีในเครื่องแล้วลงให้เอง</p></details>
   <details><summary>ซื้อขาดแล้วปีหน้าต้องจ่ายอีกไหม?</summary><p>ไม่ต้อง ใช้เวอร์ชันที่ซื้อได้ตลอด สิทธิ์อัปเดตฟรี 1 ปี หลังจากนั้นถ้าอยากได้ฟีเจอร์ใหม่ค่อยต่อสิทธิ์อัปเดต (ไม่บังคับ)</p></details>
   <details><summary>ใช้ได้กี่เครื่อง? เปลี่ยนคอมทำยังไง?</summary><p>1 บัญชีใช้ได้ 2 เครื่องพร้อมกัน เปลี่ยนเครื่องกด "ถอด" เครื่องเก่าในหน้าบัญชีแล้วล็อกอินเครื่องใหม่ได้เลย</p></details>
@@ -320,7 +340,7 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   <p>เราเก็บเฉพาะอีเมล ชื่อ/ที่อยู่สำหรับออกใบเสร็จ (ถ้าท่านกรอก) รหัสเครื่องที่ล็อกอิน และประวัติการชำระเงิน เพื่อใช้ยืนยันสิทธิ์และออกใบเสร็จเท่านั้น ไม่ขายหรือส่งต่อข้อมูลให้บุคคลอื่น การชำระเงินดำเนินการผ่านผู้ให้บริการรับชำระเงินที่ได้รับอนุญาต เราไม่เห็นและไม่เก็บข้อมูลบัตรหรือบัญชีธนาคารของท่าน ขอลบข้อมูลได้โดยติดต่อเราทางอีเมล</p>
 </div></section>
 
-<section id="contact" class="alt"><div class="wrap">
+<section id="contact"><div class="wrap">
   <h2>ติดต่อ / ผู้ขาย</h2>
   <div class="card contact">
     <table>
@@ -335,11 +355,12 @@ footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 
 <footer><div class="wrap">© 2569 REVOTECH · revotechth.com · Autodesk และ Revit เป็นเครื่องหมายการค้าของ Autodesk, Inc. REVOTECH ไม่มีส่วนเกี่ยวข้องกับ Autodesk</div></footer>
 
-<div class="lb" id="lb"><button class="x" aria-label="ปิด">×</button><video id="lbv" controls playsinline></video><div class="t" id="lbt"></div></div>
+<div class="lb" id="lb"><button class="x" aria-label="ปิด">×</button><video id="lbv" controls playsinline></video><img id="lbi" alt="" hidden><div class="t" id="lbt"></div></div>
 <script>
-const lb=document.getElementById('lb'),lbv=document.getElementById('lbv'),lbt=document.getElementById('lbt');
-document.querySelectorAll('.reel').forEach(r=>r.addEventListener('click',()=>{lbv.src=r.dataset.src;lbt.textContent=r.dataset.t;lb.classList.add('open');lbv.play().catch(()=>{});}));
-function close(){lb.classList.remove('open');lbv.pause();lbv.removeAttribute('src');lbv.load();}
+const lb=document.getElementById('lb'),lbv=document.getElementById('lbv'),lbt=document.getElementById('lbt'),lbi=document.getElementById('lbi');
+document.querySelectorAll('.gal a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();lbi.src=a.href;lbi.hidden=false;lbv.hidden=true;lbt.textContent=a.querySelector('span').textContent;lb.classList.add('open');}));
+document.querySelectorAll('.reel').forEach(r=>r.addEventListener('click',()=>{lbi.hidden=true;lbv.hidden=false;lbv.src=r.dataset.src;lbt.textContent=r.dataset.t;lb.classList.add('open');lbv.play().catch(()=>{});}));
+function close(){lb.classList.remove('open');lbv.pause();lbv.removeAttribute('src');lbv.load();lbi.removeAttribute('src');}
 lb.querySelector('.x').onclick=close;lb.addEventListener('click',e=>{if(e.target===lb)close();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 document.querySelectorAll('.filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.reel').forEach(r=>r.style.display=(b.dataset.f==='all'||r.dataset.k===b.dataset.f)?'':'none');});
